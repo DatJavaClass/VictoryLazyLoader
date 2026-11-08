@@ -2,6 +2,7 @@
 import { MODULE_ID, TYPES, L } from './tree.js';
 import { LazyLoaderApp } from './app.js';
 import { LOG, ACTS, say, discover, resolve, plan, run, runSet, runQueue, swap, migrate } from './runner.js';
+import './stairs.js';
 
 let app = null;
 const open = () => (app ??= new LazyLoaderApp()).render(true);
