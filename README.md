@@ -68,8 +68,6 @@ Two world settings, both on by default: relock compendiums after a write, and Mi
 
 `game.modules.get('victory-lazy-loader').api` exposes `runSet`, `runQueue`, `swap(out, in)`, `unpack`, `repack`, `validate`, `sets`, `queues`, `list`, and `LOG`, with hooks `vll.ready`, `vll.done`, and `vll.queueDone`. `load` and `export` still answer as aliases from 1.x.
 
-AI was used to assist in the refactoring and streamlining of the module from its original macro form.
-
 ## Changes
 
 - 2.3.2: compatibility fix with Stairways.

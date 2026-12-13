@@ -1,4 +1,11 @@
-/* Player side Stairways repair, no world writes. */
+/*
+File Name: stairs.js
+Creator: Victor S. (DatJavaClass)
+Associated Files: vll.js, tree.js
+Exposed Vars: none
+Exposed Funcs: drift, sweep
+Desc: Player side Stairways repair, no world writes. When a scene's stairway list drifts from its flags, the list is rebuilt from the flags on this client and the viewed scene redraws. Runs on load, on create and on flag changes. Console handle on the module as stairs (sweep, drift).
+*/
 import { MODULE_ID } from './tree.js';
 
 const SW = 'stairways'; /* Stairways module id */
@@ -26,6 +33,7 @@ function heal(s, why) {
 
   note(`${why}: rebuilt ${s.stairways.size} on ${s.name}`);
   if (canvas.ready && canvas.scene?.id === s.id) canvas.draw(); /* in: viewed scene, out: redraw it */
+
   return true;
 }
 
